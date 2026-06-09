@@ -1,0 +1,47 @@
+{
+  "sitio": {
+    "nombre": "Vinolillo",
+    "slogan": "Especialistas en la curaduría de vinos finos",
+    "email": "contacto@vinolillo.com",
+    "telefono": "+506 2200-0000"
+  },
+  "producto": {
+    "id": 1,
+    "nombre": "Don Melchor Cabernet Sauvignon",
+    "subcategoria": "Vino Tinto",
+    "pais": "Chile",
+    "anio": 2020,
+    "badge": "PREMIUM SELECT",
+    "descripcion": "Vino emblemático chileno con notas de moras negras, cedro y tabaco, acompañadas de taninos firmes y una estructura elegante.",
+    "precio": 42.75,
+    "alcohol": 14.0,
+    "descuento": 0,
+    "imagen": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Don_Melchor.jpg/400px-Don_Melchor.jpg"
+  },
+  "relacionados": [
+    {
+      "nombre": "Montes Alpha Cabernet Sauvignon",
+      "marca": "MONTES",
+      "precio": 14.24,
+      "imagen": "https://via.placeholder.com/200x340?text=Montes+Alpha"
+    },
+    {
+      "nombre": "Achaval Ferrer Quimera",
+      "marca": "ACHAVAL FERRER",
+      "precio": 21.95,
+      "imagen": "https://via.placeholder.com/200x340?text=Quimera"
+    },
+    {
+      "nombre": "Torres Mas La Plana",
+      "marca": "TORRES",
+      "precio": 25.65,
+      "imagen": "https://via.placeholder.com/200x340?text=Mas+La+Plana"
+    },
+    {
+      "nombre": "Zuccardi Valle de Uco Malbec",
+      "marca": "ZUCCARDI",
+      "precio": 18.80,
+      "imagen": "https://via.placeholder.com/200x340?text=Zuccardi"
+    }
+  ]
+}
