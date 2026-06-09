@@ -16,32 +16,32 @@
     "precio": 42.75,
     "alcohol": 14.0,
     "descuento": 0,
-    "imagen": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Don_Melchor.jpg/400px-Don_Melchor.jpg"
+    "imagen": "https://raw.githubusercontent.com/DanielVanetti/Tarea5-Vinolillo/main/img/Concha_y_Toro_Don_Melchor_Cabernet_Sauvignon-removebg-preview.avif"
   },
   "relacionados": [
     {
       "nombre": "Montes Alpha Cabernet Sauvignon",
       "marca": "MONTES",
       "precio": 14.24,
-      "imagen": "https://via.placeholder.com/200x340?text=Montes+Alpha"
+      "imagen": "https://raw.githubusercontent.com/DanielVanetti/Tarea5-Vinolillo/main/img/Montes_Alpha_Cabernet_Sauvignon-removebg-preview.avif"
     },
     {
       "nombre": "Achaval Ferrer Quimera",
       "marca": "ACHAVAL FERRER",
       "precio": 21.95,
-      "imagen": "https://via.placeholder.com/200x340?text=Quimera"
+      "imagen": "https://raw.githubusercontent.com/DanielVanetti/Tarea5-Vinolillo/main/img/Achaval_Ferrer_Quimera-removebg-preview.avif"
     },
     {
-      "nombre": "Torres Mas La Plana",
+      "nombre": "Torres Mas La Plana Cabernet Sauvignon",
       "marca": "TORRES",
       "precio": 25.65,
-      "imagen": "https://via.placeholder.com/200x340?text=Mas+La+Plana"
+      "imagen": "https://raw.githubusercontent.com/DanielVanetti/Tarea5-Vinolillo/main/img/Torres_Mas_La_Plana_Cabernet_Sauvignon-removebg-preview.avif"
     },
     {
       "nombre": "Zuccardi Valle de Uco Malbec",
       "marca": "ZUCCARDI",
       "precio": 18.80,
-      "imagen": "https://via.placeholder.com/200x340?text=Zuccardi"
+      "imagen": "https://raw.githubusercontent.com/DanielVanetti/Tarea5-Vinolillo/main/img/Zuccardi_Valle_de_Uco_Malbec-removebg-preview.avif"
     }
   ]
 }
